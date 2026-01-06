@@ -35,7 +35,7 @@ void Board::initialize() {
 
 Cell Board::getCell(const Position& pos) const {
     if (!pos.isValid()) {
-        return Cell::Empty;
+        return Cell::Empty; // захист від виходу за межі
     }
     return cells[pos.y][pos.x];
 }
