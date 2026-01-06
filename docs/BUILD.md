@@ -76,26 +76,6 @@ python main.py
 
 Python автоматично знайде backend.exe у стандартних місцях.
 
-## Структура файлів після збірки
-
-```
-OOP/
-├── backend_cpp/
-│   ├── build/ або out/build/
-│   │   └── Debug/
-│   │       └── backend.exe    ← Виконуваний файл
-│   ├── include/               ← Заголовкові файли
-│   ├── src/                   ← Вихідний код C++
-│   └── CMakeLists.txt
-├── frontend_python/
-│   ├── main.py                ← Запустити звідси
-│   ├── config.py
-│   ├── engine_client.py
-│   └── game_gui.py
-└── docs/
-    └── TZ.md                  ← Технічне завдання
-```
-
 ## Можливі проблеми
 
 ### Backend не знайдено

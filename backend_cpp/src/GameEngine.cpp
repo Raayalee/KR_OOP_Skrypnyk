@@ -11,12 +11,12 @@ void GameEngine::newGame() {
 std::vector<Position> GameEngine::getLegalMoves(const Position& from) const {
     std::vector<Position> moves;
     
-    // Перевірити чи позиція валідна
+    // Перевірити, чи позиція валідна
     if (!from.isValid()) {
         return moves;
     }
     
-    // Перевірити чи фішка належить поточному гравцю
+    // Перевірити, чи фішка належить поточному гравцю
     Cell fromCell = state.getBoard().getCell(from);
     Cell expectedCell = playerToCell(state.getCurrentPlayer());
     if (fromCell != expectedCell) {
@@ -42,7 +42,7 @@ std::vector<Position> GameEngine::getLegalMoves(const Position& from) const {
 }
 
 bool GameEngine::applyMove(const Move& move, std::string& errorMsg) {
-    // Перевірити чи гра вже закінчена
+    // Перевірити, чи гра вже закінчена
     if (state.getHasWinner()) {
         errorMsg = "Game is already finished";
         return false;
